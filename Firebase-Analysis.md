@@ -11,7 +11,6 @@ Both Realtime Database and Cloud Firestore are NoSQL Databases.
 * Stores data as one large JSON tree.
 * Simple data is very easy to store.
 * Complex, hierarchical data is harder to organize at scale.
-* Learn more about the Realtime Database data model.
 
 **Cloud Firestore**
 * Stores data in documents organized in collections.
