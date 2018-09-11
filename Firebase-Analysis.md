@@ -35,6 +35,10 @@ providers such as Google/Twitter/Facebook
 * Supports email, provider, and phone number based sign-in options
 
 **Links:**
+* Comparisons:
+    * https://stackoverflow.com/questions/46549766/whats-the-difference-between-cloud-firestore-and-the-firebase-realtime-database
+* React Wrapper for FirebaseUI:
+    * https://github.com/firebase/firebaseui-web-react
 * Web integration: 
- * https://firebase.google.com/docs/auth/web/firebaseui
- * https://github.com/firebase/firebaseui-web
+    * https://firebase.google.com/docs/auth/web/firebaseui
+    * https://github.com/firebase/firebaseui-web
