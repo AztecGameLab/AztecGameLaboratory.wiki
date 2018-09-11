@@ -18,3 +18,16 @@ Both Realtime Database and Cloud Firestore are NoSQL Databases.
 * Complex, hierarchical data is easier to organize at scale, using subcollections within documents.
 * Requires less denormalization and data flattening.
 ***
+**Authentication**
+* Either use FirebaseUI or Firebase SDK to authenticate users. FirebaseUI is built on top of Firebase SDK.
+
+**FirebaseUI**
+* JS library to streamline user auth with email/password sign-in as well as support for 
+providers such as Google/Twitter/Facebook
+* Handles cases such as account recovery and account linking
+* Mobile-friendly integration
+
+**Firebase SDK**
+* More customizable but requires significantly more configuration
+* Supports email, provider, and phone number based sign-in options
+
