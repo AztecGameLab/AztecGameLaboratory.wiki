@@ -31,8 +31,9 @@ providers such as Google/Twitter/Facebook
 **Firebase SDK**
 * More customizable but requires significantly more configuration
 * Supports email, provider, and phone number based sign-in options
-
-**Links:**
+---
+Links
+---
 * Comparisons:
     * https://stackoverflow.com/questions/46549766/whats-the-difference-between-cloud-firestore-and-the-firebase-realtime-database
 * [React Wrapper for FirebaseUI](https://github.com/firebase/firebaseui-web-react)
