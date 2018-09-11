@@ -32,8 +32,7 @@ providers such as Google/Twitter/Facebook
 **Links:**
 * Comparisons:
     * https://stackoverflow.com/questions/46549766/whats-the-difference-between-cloud-firestore-and-the-firebase-realtime-database
-* React Wrapper for FirebaseUI:
-    * https://github.com/firebase/firebaseui-web-react
+* [React Wrapper for FirebaseUI](https://github.com/firebase/firebaseui-web-react)
 * Web integration: 
     * https://firebase.google.com/docs/auth/web/firebaseui
     * https://github.com/firebase/firebaseui-web
