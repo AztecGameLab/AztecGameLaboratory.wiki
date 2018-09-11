@@ -19,6 +19,9 @@ Goal:
 4. Send notifications if build in dev or master have broken
 - [Send notifications](https://docs.travis-ci.com/user/notifications)
 
+From Zero to Deployed
+---
+[Medium Article Example](https://medium.com/quick-code/from-zero-to-deployed-with-react-travisci-and-surge-9be99350cf8b)
 
 Future:
 1. Run integration tests for basic functionality
