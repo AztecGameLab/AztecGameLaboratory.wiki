@@ -1,3 +1,5 @@
+Comparison
+---
 **Data model**
 
 Both Realtime Database and Cloud Firestore are NoSQL Databases.
@@ -16,6 +18,7 @@ Both Realtime Database and Cloud Firestore are NoSQL Databases.
 * Requires less denormalization and data flattening.
 ***
 **Authentication**
+---
 * Either use FirebaseUI or Firebase SDK to authenticate users. FirebaseUI is built on top of Firebase SDK.
 
 **FirebaseUI**
