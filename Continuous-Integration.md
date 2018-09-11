@@ -9,6 +9,9 @@ Platform: TravisCI
 ---
 - It is the continuous integration system we are most experienced with. If requirements change, we can look into alternatives.
 
+1. Go to [TravisCI](https://docs.travis-ci.com/user/pull-requests)
+2. Look at our project AztecGameLaboratory
+
 Goal:
 1. Run unit tests and linting scripts for each submitted PR
 - [Building PR's](https://docs.travis-ci.com/user/pull-requests/)
