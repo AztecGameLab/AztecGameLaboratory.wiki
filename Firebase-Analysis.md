@@ -24,8 +24,9 @@ Both Realtime Database and Cloud Firestore are NoSQL Databases.
 **FirebaseUI**
 * JS library to streamline user auth with email/password sign-in as well as support for 
 providers such as Google/Twitter/Facebook
+* Contains React wrapper for easy integration
 * Handles cases such as account recovery and account linking
-* Mobile-friendly integration
+* Mobile-friendly implementation
 
 **Firebase SDK**
 * More customizable but requires significantly more configuration
