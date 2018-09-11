@@ -3,7 +3,7 @@ Realtime Database
 Firestore
 How to example
 
-**Data model**
+**Data model** \n
 Both Realtime Database and Cloud Firestore are NoSQL Databases.
 
 **Realtime Database**	
