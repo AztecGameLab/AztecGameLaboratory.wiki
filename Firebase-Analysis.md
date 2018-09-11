@@ -3,7 +3,8 @@ Realtime Database
 Firestore
 How to example
 
-**Data model** \n
+**Data model**
+
 Both Realtime Database and Cloud Firestore are NoSQL Databases.
 
 **Realtime Database**	
@@ -17,3 +18,8 @@ Both Realtime Database and Cloud Firestore are NoSQL Databases.
 * Simple data is easy to store in documents, which are very similar to JSON.
 * Complex, hierarchical data is easier to organize at scale, using subcollections within documents.
 * Requires less denormalization and data flattening.
+***
+
+***
+
+***
