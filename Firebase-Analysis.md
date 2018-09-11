@@ -35,8 +35,6 @@ providers such as Google/Twitter/Facebook
 * Supports email, provider, and phone number based sign-in options
 
 **Links:**
-*
-* 
 * Web integration: 
- > https://firebase.google.com/docs/auth/web/firebaseui
- > https://github.com/firebase/firebaseui-web
+ * https://firebase.google.com/docs/auth/web/firebaseui
+ * https://github.com/firebase/firebaseui-web
