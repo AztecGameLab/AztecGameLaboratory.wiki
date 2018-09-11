@@ -1,8 +1,3 @@
-Trade-offs
-Realtime Database
-Firestore
-How to example
-
 **Data model**
 
 Both Realtime Database and Cloud Firestore are NoSQL Databases.
