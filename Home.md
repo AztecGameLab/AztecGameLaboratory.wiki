@@ -25,6 +25,3 @@ General Rules
     - Don't hold back, if you see something concerning, ping us right away
 
 [Quick Markdown Reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-
-Quick Start
----
