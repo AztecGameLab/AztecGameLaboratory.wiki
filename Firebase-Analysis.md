@@ -13,8 +13,9 @@ Both Realtime Database and Cloud Firestore are NoSQL Databases.
 * Complex, hierarchical data is harder to organize at scale.
 
 **Cloud Firestore**
-* Stores data in documents organized in collections.
-* Simple data is easy to store in documents, which are very similar to JSON.
+* Stores data in documents (key-value stores) which are grouped and organized in collections (containing more docs).
+* _Shallow queries_: can request docs without also retrieving all data underneath.
+* Querying scales to size of result set, not data set; queries are fast no matter how large data gets.
 * Complex, hierarchical data is easier to organize at scale, using subcollections within documents.
 * Requires less denormalization and data flattening.
 ***
@@ -24,6 +25,7 @@ Both Realtime Database and Cloud Firestore are NoSQL Databases.
 **FirebaseUI**
 * JS library to streamline user auth with email/password sign-in as well as support for 
 providers such as Google/Twitter/Facebook
+* Cheaper for apps that make lots of frequent updates
 * Contains React wrapper for easy integration
 * Handles cases such as account recovery and account linking
 * Mobile-friendly implementation
