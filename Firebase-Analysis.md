@@ -19,7 +19,3 @@ Both Realtime Database and Cloud Firestore are NoSQL Databases.
 * Complex, hierarchical data is easier to organize at scale, using subcollections within documents.
 * Requires less denormalization and data flattening.
 ***
-
-***
-
-***
