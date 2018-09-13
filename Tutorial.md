@@ -32,15 +32,18 @@ Redux
 3. Add mapStateToProps
 4. Use a selector to retrieve testData
 5. Display testData.test within your tutorial component
+>[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/38b5fc008f748da34d797fdbb90bc739df77cc02)
 
 Redux Actions
 ---
 1. Add a mapDispatchToProps to your component
 2. Import testAction
 3. Create a button to use the testAction 
+>[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/e08cefed7ff03319e5edce8e20f93e9bd73b959e)
 4. Observe that in Redux Dev Tools that the state changed!
 5. Make your own action in testActions.js
 6. Edit the testReducer.js to receive and change it's state based on that action!
+>[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/4da94213f018e395c9f2a2d11ce115f4b797a257)
 
 Testing
 ---
@@ -48,10 +51,14 @@ Testing
 1. Create a unit test for your component
 2. yarn test
 3. Make sure it works
+>[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/67588cbce73a02568d2b4d2db81757182c7322b4)
 
 Workflow
 ---
 1. Submit a PR to merge your tut-<First Name + Last Name> into tutorial
+
+<img width="803" alt="screen shot 2018-09-12 at 6 51 01 pm" src="https://user-images.githubusercontent.com/18412636/45462431-9eda1780-b6bc-11e8-8fe9-7d0e87e84b9e.png">
+
 2. Use the PR template under .github folder or in the wiki
 3. Assign reviewers and yourself as assignee on the right sidebar
 
