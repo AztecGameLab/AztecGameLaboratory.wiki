@@ -62,6 +62,8 @@ Workflow
 2. Use the PR template under .github folder or in the wiki
 3. Assign reviewers and yourself as assignee on the right sidebar
 
+>[My Example PR Here](https://github.com/AztecGameLab/AztecGameLaboratory/pull/2)
+
 Finally, the checks will run, someone will approve and you're officially a AGL Developer!
 Please ping me if you have any questions and check out my tutorial branch tut-kdo if you get stuck!
 
