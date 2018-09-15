@@ -3,6 +3,7 @@
 Let's learn how to develop simple pieces of the website to prepare you for coding the actual site!
 
 > **Lost? Make sure to read the README.md first!**
+
 > **Stuck? Check out branch `tut-kdo` for reference!**
 
 1. Pull the branch called `tutorial`
