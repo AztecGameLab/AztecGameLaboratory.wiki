@@ -1,8 +1,8 @@
-Getting Started
+<span role="img" aria-label="Books">📚</span> Getting Started
 ---
 Let's learn how to develop simple pieces of the website to prepare you for coding the actual site!
 
-> Stuck? Check out `tut-kdo`, I've created commits that follow the tutorial and finished the process!
+> **Stuck? Check out branch `tut-kdo` for reference!**
 
 1. Pull the branch called `tutorial`
 2. Create a branch `tut-<First Name Initial + Last Name>` from the tutorial branch
@@ -13,11 +13,16 @@ Branch name: tut-kdo
 ``` 
 3. With VSCode open, open the terminal and type `yarn` (You should be in the AztecGameLaboratory directory!)
 ```
-C:\Users\YOUR_COMPUTER_NAME\WHERE_THE_REPO_WAS_CLONED\AztecGameLaboratory>
+C:\Users\YOUR_COMPUTER_NAME\WHERE_THE_REPO_WAS_CLONED\AztecGameLaboratory> yarn
 ```
-4. `yarn start`
-5. Open the tutorial folder
-6. Create your own folder as tut-<First Name Initial + Last Name> 
+4. Start your development locally on your computer with `yarn start`
+5. Open the `tutorial` folder located in `src/`
+6. Create your own folder as tut-<First Name Initial + Last Name> within the `tutorial` folder
+```
+First Name: Andrew (a)
+Last Name: De Leon (deleon)
+Folder name: tut-adeleon
+```  
 
 React
 ---
