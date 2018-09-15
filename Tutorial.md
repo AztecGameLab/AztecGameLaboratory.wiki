@@ -2,20 +2,27 @@ Getting Started
 ---
 Let's learn how to develop simple pieces of the website to prepare you for coding the actual site!
 
-> Stuck? Check out tut-kdo, I've created commits that follow the tutorial and finished the process
+> Stuck? Check out `tut-kdo`, I've created commits that follow the tutorial and finished the process!
 
-1. Pull branch tutorial
-2. Create a branch tut-<First Name Initial + Last Name> from the tutorial branch
-   - tut-kdo
-3. yarn
-4. yarn start
+1. Pull the branch called `tutorial`
+2. Create a branch `tut-<First Name Initial + Last Name>` from the tutorial branch
+```
+First Name: Kevin (k)
+Last Name: Do (do)
+Branch name: tut-kdo
+``` 
+3. With VSCode open, open the terminal and type `yarn` (You should be in the AztecGameLaboratory directory!)
+```
+C:\Users\YOUR_COMPUTER_NAME\WHERE_THE_REPO_WAS_CLONED\AztecGameLaboratory>
+```
+4. `yarn start`
 5. Open the tutorial folder
 6. Create your own folder as tut-<First Name Initial + Last Name> 
 
 React
 ---
 [React Documentation](https://reactjs.org/docs/hello-world.html)
-1. Create a file named Tutorial.js
+1. Create a file named `Tutorial.js`
 2. Create a class component <First Name + Last Name> + Tutorial
    - KevinDoTutorial
 >[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/58cabcfaf9a9e132d5480bf6ba7bb25ceb6e73b1)
