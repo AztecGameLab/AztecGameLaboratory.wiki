@@ -1,9 +1,8 @@
 <span role="img" aria-label="Books">📚</span> Getting Started
 ---
 Let's learn how to develop simple pieces of the website to prepare you for coding the actual site!
-Make sure to read the README.md of the repo before advancing!
 
-> **Stuck? Check out branch `tut-kdo` for reference!**
+> **Lost? Make sure to read the README.md first! Stuck? Check out branch `tut-kdo` for reference!**
 
 1. Pull the branch called `tutorial`
 2. Create a branch `tut-<First Name Initial + Last Name>` from the tutorial branch
