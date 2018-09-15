@@ -17,7 +17,7 @@ C:\Users\YOUR_COMPUTER_NAME\WHERE_THE_REPO_WAS_CLONED\AztecGameLaboratory> yarn
 ```
 4. Start your development locally on your computer with `yarn start`
 5. Open the `tutorial` folder located in `src/`
-6. Create your own folder as tut-<First Name Initial + Last Name> within the `tutorial` folder
+6. Create your own folder as `tut-<First Name Initial + Last Name>` within the `tutorial` folder
 ```
 First Name: Andrew (a)
 Last Name: De Leon (deleon)
