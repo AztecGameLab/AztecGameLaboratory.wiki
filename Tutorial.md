@@ -124,15 +124,15 @@ Testing
 [Jest Documentation](https://jestjs.io/docs/en/getting-started.html)<br/>
 Install the prerequisites for using jest with React:<br/>
 * Enzyme Adapter for React v16:<br/>
-yarn --save-dev enzyme enzyme-adapter-react-16
+   * yarn --save-dev enzyme enzyme-adapter-react-16 <br/>
+   * _Alternatively:_ npm i --save-dev enzyme enzyme-adapter-react-16
 
 1. Refactor counter in tutorial to its own Component
 >[Git Commit for Tutorial](https://github.com/AztecGameLab/AztecGameLaboratory/blob/a25e6584f3822138784bd832635a148410ebc45f/src/tutorial/tut-jzou/Tutorial.js) <br/>
 >[Git Commit for Counter](https://github.com/AztecGameLab/AztecGameLaboratory/blob/c52b5af8144a4bf8a89cfe36b4661fe42557d01e/src/tutorial/tut-jzou/Counter.js)
 2. Create a unit test for your component
 >[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/blob/c52b5af8144a4bf8a89cfe36b4661fe42557d01e/src/tutorial/tut-jzou/Counter.test.js)
-2. yarn test and make sure all tests pass
->[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/67588cbce73a02568d2b4d2db81757182c7322b4)
+3. yarn test and make sure all tests pass
 
 Workflow
 ---
