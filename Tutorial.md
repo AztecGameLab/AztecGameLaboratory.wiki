@@ -1,6 +1,7 @@
 <span role="img" aria-label="Books">📚</span> Getting Started
 ---
 Let's learn how to develop simple pieces of the website to prepare you for coding the actual site!
+Make sure to read the README.md of the repo before advancing!
 
 > **Stuck? Check out branch `tut-kdo` for reference!**
 
@@ -22,20 +23,80 @@ C:\Users\YOUR_COMPUTER_NAME\WHERE_THE_REPO_WAS_CLONED\AztecGameLaboratory> yarn
 First Name: Andrew (a)
 Last Name: De Leon (deleon)
 Folder name: tut-adeleon
-```  
+``` 
+7. Change directory to the folder you just created
 
-React
+<span role="img" aria-label="Atom Symbol">⚛️</span> React
 ---
 [React Documentation](https://reactjs.org/docs/hello-world.html)
 1. Create a file named `Tutorial.js`
-2. Create a class component <First Name + Last Name> + Tutorial
-   - KevinDoTutorial
->[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/58cabcfaf9a9e132d5480bf6ba7bb25ceb6e73b1)
-3. Create a functional component and add it to your class component
-3. Import that component in App.js
->[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/6213330bb5a4a178847a783d540813599b2aa86b)
+2. Create a class component within the file you just made `<First Name + Last Name> + Tutorial`
+>[Git Commit Reference](https://github.com/AztecGameLab/AztecGameLaboratory/commit/58cabcfaf9a9e132d5480bf6ba7bb25ceb6e73b1)
+```
+import React, { Component } from "react";
 
-Redux
+class KevinDoTutorial extends Component {
+  render() {
+    return ();
+  }
+}
+
+export default KevinDoTutorial;
+```
+3. Create a functional component and add it to your class component
+```
+import React, { Component } from "react";
+
+class KevinDoTutorial extends Component {
+    state = {
+        count: 0
+    };
+
+    onClickHandleCount = e => {
+        this.setState({
+            count: (this.state.count += 1)
+        });
+    };
+
+    render() {
+        return (
+            <React.Fragment>
+                <FunctionalComponent />
+                <button onClick={this.onClickHandleCount}>Click me to increase count!</button>
+                Count: {this.state.count}
+            </React.Fragment>
+        );
+    }
+}
+
+const FunctionalComponent = () => {
+    return <h1>Hi, I am a FunctionalComponent</h1>;
+};
+
+export default KevinDoTutorial;
+```
+3. Import that component you just made in `App.js`
+>[Git Commit Reference](https://github.com/AztecGameLab/AztecGameLaboratory/commit/6213330bb5a4a178847a783d540813599b2aa86b)
+```
+import KevinDoTutorial from "./tutorial/tut-kdo/Tutorial";
+
+...
+
+class App extends Component {
+  render() {
+    return (
+      <div className="App">
+        ...
+        <KevinDoTutorial />
+      </div>
+    );
+  }
+}
+
+export default App;
+```
+
+<span role="img" aria-label="Atom Symbol">⚛️</span> Redux
 ---
 [Redux Documentation](https://redux.js.org/)
 [Reselect Documentation](https://github.com/reduxjs/reselect)
