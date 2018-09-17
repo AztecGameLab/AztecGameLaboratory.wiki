@@ -49,29 +49,29 @@ export default KevinDoTutorial;
 import React, { Component } from "react";
 
 class KevinDoTutorial extends Component {
-    state = {
-        count: 0
-    };
+  state = {
+    count: 0
+  };
 
-    onClickHandleCount = e => {
-        this.setState({
-            count: (this.state.count += 1)
-        });
-    };
+  onClickHandleCount = e => {
+    this.setState({
+      count: (this.state.count += 1)
+    });
+  };
 
-    render() {
-        return (
-            <React.Fragment>
-                <FunctionalComponent />
-                <button onClick={this.onClickHandleCount}>Click me to increase count!</button>
-                Count: {this.state.count}
-            </React.Fragment>
-        );
-    }
+  render() {
+    return (
+      <React.Fragment>
+        <FunctionalComponent />
+        <button onClick={this.onClickHandleCount}>Click me to increase count!</button>
+        <p>Count: {this.state.count}</p>
+      </React.Fragment>
+    );
+  }
 }
 
 const FunctionalComponent = () => {
-    return <h1>Hi, I am a FunctionalComponent</h1>;
+  return <h1>Hi, I am a FunctionalComponent</h1>;
 };
 
 export default KevinDoTutorial;
@@ -100,24 +100,136 @@ export default App;
 <span role="img" aria-label="Atom Symbol">⚛️</span> Redux
 ---
 [Redux Documentation](https://redux.js.org/)
-[Reselect Documentation](https://github.com/reduxjs/reselect)
-1. Import react-redux
-2. Connect your component
-3. Add mapStateToProps
-4. Use a selector to retrieve testData
-5. Display testData.test within your tutorial component
->[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/38b5fc008f748da34d797fdbb90bc739df77cc02)
 
-Redux Actions
+[Reselect Documentation](https://github.com/reduxjs/reselect)
+1. Import `react-redux` to `Tutorial.js`
+```
+import { connect } from "react-redux";
+```
+2. Connect your component and replace the previous export in `Tutorial.js`
+```
+export default connect(mapStateToProps)(KevinDoTutorial);
+```
+3. Add `mapStateToProps` right above the export
+```
+const mapStateToProps = state => {
+  return {
+    testData: selectTestData(state)
+  };
+};
+```
+4. Use a selector to retrieve `testData`
+```
+import { selectTestData } from "../../redux/testSelector";
+```
+5. Display `testData.test` within in your `Tutorial.js`
+>[Git Commit Reference](https://github.com/AztecGameLab/AztecGameLaboratory/commit/38b5fc008f748da34d797fdbb90bc739df77cc02)
+```
+...
+
+render() {
+  return (
+    <React.Fragment>
+      <FunctionalComponent />
+      <p>Redux Data: {this.props.testData.test}</p>
+      <button onClick={this.onClickHandleCount}>Click me to increase count!</button>
+      <p>Count: {this.state.count}</p>
+    </React.Fragment>
+  );
+}
+
+...
+```
+
+<span role="img" aria-label="Bookmark Tabs">📑</span> Redux Actions
 ---
-1. Add a mapDispatchToProps to your component
-2. Import testAction
-3. Create a button to use the testAction 
->[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/e08cefed7ff03319e5edce8e20f93e9bd73b959e)
+1. Import testAction to `Tutorial.js`
+```
+import { bindActionCreators } from "redux";
+import { testAction } from "../../redux/testActions";
+```
+2. Add a `mapDispatchToProps` and reconfigure the `export default connect`
+```
+...
+
+const mapDispatchToProps = dispatch =>
+  bindActionCreators(
+    {
+      testAction
+    },
+    dispatch
+  );
+
+export default connect(
+  mapStateToProps,
+  mapDispatchToProps
+)(KevinDoTutorial);
+```
+3. Create a button to use the `testAction`
+>[Git Commit Reference](https://github.com/AztecGameLab/AztecGameLaboratory/commit/e08cefed7ff03319e5edce8e20f93e9bd73b959e)
+```
+...
+
+render() {
+  return (
+    <React.Fragment>
+      <FunctionalComponent />
+      <p>Redux Data: {this.props.testData.test}</p>
+      <button onClick={this.onClickHandleCount}>Click me to increase count!</button>
+      <p>Count: {this.state.count}</p>
+      <button onClick={this.props.testAction}>Click me to run testAction!</button>
+    </React.Fragment>
+  );
+}
+
+...
+```
 4. Observe that in Redux Dev Tools that the state changed!
-5. Make your own action in testActions.js
-6. Edit the testReducer.js to receive and change it's state based on that action!
+![ltestActionDEMO](https://user-images.githubusercontent.com/10361542/45604683-a4509e00-b9eb-11e8-9c85-87cbd3e1ace2.PNG)
+5. Make your own action in `testActions.js` in the folder `redux`
+```
+...
+
+export const kevinAction = () => {
+  return {
+    type: "KEVIN",
+    payload: "hehe xd"
+  };
+};
+```
+6. Edit the `testReducer.js` in the folder `redux` to receive and change it's state based on that action!
 >[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/commit/4da94213f018e395c9f2a2d11ce115f4b797a257)
+```
+export default (state = initialState, action) => {
+    switch (action.type) {
+        case "TEST_ACTION":
+            return { test: "Hello Redux" };
+        case "KEVIN":
+            return { test: "KEVIN WAS HERE" };
+        default:
+            return state;
+    }
+};
+```
+7. Update the `Tutorial.js`!
+```
+import { testAction, kevinAction } from "../../redux/testActions";
+
+...
+
+<button onClick={this.props.kevinAction}>Click me to run kevinAction!</button>
+
+...
+
+const mapDispatchToProps = dispatch =>
+  bindActionCreators(
+    {
+      testAction,
+      kevinAction
+    },
+    dispatch
+  );
+```
 
 Testing
 ---
