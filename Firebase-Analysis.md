@@ -49,6 +49,39 @@ ES Modules:
 import firebase from 'firebase/app';
 import 'firebase/<PACKAGE>';
 ```
+***
+Security
+---
+[**Firestore**](https://firebase.google.com/docs/firestore/security/get-started)
+
+* Every request to/from Firestore is evaluated against established security rules before reading/writing any data.
+* If rules deny access to any of the requested document paths, the entire request is invalid.
+
+* Cloud Firestore also provides a rules simulator to test the ruleset. The simulator can be accessed from the Rules tab in the Cloud Firestore section of the Firebase console.
+
+* Rules can be deployed by using either the Firebase Console's Rules tab or the [Firebase CLI](https://firebase.google.com/docs/cli/)
+
+[**Rule Structuring**](https://firebase.google.com/docs/firestore/security/rules-structure)
+* All Cloud Firestore Security Rules consist of match statements, which identify documents in your database, and allow expressions, which control access to those documents:
+```
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /<some_path>/ {
+      allow read, write: if <some_condition>;
+    }
+  }
+}
+```
+* All match statements should point to **documents**, not collections. A match statement can point to a specific document, as in match /cities/SF or use wildcards to point to any document in the specified path, as in match /cities/{city}.
+
+* You can only access documents that your security rules specifically allow you to access. In the previous `cities` example, the rules shown only allow access **only** to documents in the cities collection; they also deny access to documents in all other collections.
+   * As a result of denying access to subcollections, explicit rules must be given in order to access them through the use of a nested match statement.
+
+* Refer to the use of **recursive wildcards** in the documentation linked in the title of this block.
+
+[**Conditions**](https://firebase.google.com/docs/firestore/security/rules-conditions)
+
+[**Queries and Rules**](https://firebase.google.com/docs/firestore/security/rules-query)
 
 Links
 ---
