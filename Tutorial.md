@@ -99,8 +99,7 @@ export default App;
 
 <span role="img" aria-label="Atom Symbol">⚛️</span> Redux
 ---
-[Redux Documentation](https://redux.js.org/)
-
+[Redux Documentation](https://redux.js.org/)<br/>
 [Reselect Documentation](https://github.com/reduxjs/reselect)
 1. Import `react-redux` to `Tutorial.js`
 ```
@@ -231,20 +230,46 @@ const mapDispatchToProps = dispatch =>
   );
 ```
 
-Testing
+<span role="img" aria-label="Desktop Computer">🖥️</span> Testing
 ---
 [Jest Documentation](https://jestjs.io/docs/en/getting-started.html)<br/>
-Install the prerequisites for using jest with React:<br/>
-* Enzyme Adapter for React v16:<br/>
-   * yarn --save-dev enzyme enzyme-adapter-react-16 <br/>
-   * _Alternatively:_ npm i --save-dev enzyme enzyme-adapter-react-16
+[Enzyme Documentation](https://github.com/airbnb/enzyme/blob/master/README.md)<br/>
+1. Install the prerequisites for using `Jest` with `React`
+```
+yarn add --dev jest
+```
+2. Install `Enzyme`
+```
+Enzyme Adapter for React v16:
 
-1. Refactor counter in tutorial to its own Component
->[Git Commit for Tutorial](https://github.com/AztecGameLab/AztecGameLaboratory/blob/a25e6584f3822138784bd832635a148410ebc45f/src/tutorial/tut-jzou/Tutorial.js) <br/>
+yarn --save-dev enzyme enzyme-adapter-react-16
+
+(or if using npm)
+
+npm i --save-dev enzyme enzyme-adapter-react-16
+```
+3. Refactor the counter in `Tutorial.js` to its own component called `Counter.js`
+>[Git Commit for Tutorial](https://github.com/AztecGameLab/AztecGameLaboratory/blob/a25e6584f3822138784bd832635a148410ebc45f/src/tutorial/tut-jzou/Tutorial.js)
 >[Git Commit for Counter](https://github.com/AztecGameLab/AztecGameLaboratory/blob/c52b5af8144a4bf8a89cfe36b4661fe42557d01e/src/tutorial/tut-jzou/Counter.js)
-2. Create a unit test for your component
+2. Create a unit test for your component by creating a `FILE_NAME.test.js`
 >[Git Commit](https://github.com/AztecGameLab/AztecGameLaboratory/blob/c52b5af8144a4bf8a89cfe36b4661fe42557d01e/src/tutorial/tut-jzou/Counter.test.js)
-3. yarn test and make sure all tests pass
+```
+import React from "react";
+import { shallow } from "enzyme";
+import Counter from "./Counter";
+
+it("increments count correctly after the button is pressed", () => {
+  const wrapper = shallow(<Counter />);
+
+  wrapper.find("button").simulate("click");
+  wrapper.update();
+
+  expect(wrapper.state().count).toEqual(1);
+});
+```
+3. To test, `yarn test` and make sure all tests pass
+* If you encounter an error with the tests not registering please look [here](https://github.com/facebook/jest/issues/6393)
+* IF you encounter an error with the enzyme adapter please look [here](https://github.com/wmonk/create-react-app-typescript/issues/185)
 
 Workflow
 ---
