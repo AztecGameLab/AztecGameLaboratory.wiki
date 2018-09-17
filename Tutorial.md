@@ -238,7 +238,7 @@ const mapDispatchToProps = dispatch =>
 ```
 yarn add --dev jest
 ```
-2. Install `Enzyme`
+2. Install `Enzyme` and `Enzyme Adapter React 16`
 ```
 Enzyme Adapter for React v16:
 
@@ -268,22 +268,59 @@ it("increments count correctly after the button is pressed", () => {
 });
 ```
 3. To test, `yarn test` and make sure all tests pass
-* If you encounter an error with the tests not registering please look [here](https://github.com/facebook/jest/issues/6393)
-* IF you encounter an error with the enzyme adapter please look [here](https://github.com/wmonk/create-react-app-typescript/issues/185)
+* If you encounter an error with the tests not starting please look [HERE](https://github.com/facebook/jest/issues/6393)
+* fF you encounter an error with the `enzyme adapter` please look [HERE](https://github.com/wmonk/create-react-app-typescript/issues/185)
 
-Workflow
+
+<span role="img" aria-label="Deciduous Tree">🌳</span> Workflow
 ---
-1. Submit a PR to merge your tut-<First Name + Last Name> into tutorial
+1. Submit a PR (Pull Request) to merge your `tut-<First Name + Last Name>` branch into `tutorial` branch
+
+![pullRequestDEMO](https://user-images.githubusercontent.com/10361542/45606056-d0255100-b9f6-11e8-8140-513c2d3fd958.PNG)
 
 <img width="803" alt="screen shot 2018-09-12 at 6 51 01 pm" src="https://user-images.githubusercontent.com/18412636/45462431-9eda1780-b6bc-11e8-8fe9-7d0e87e84b9e.png">
 
-2. Use the PR template under .github folder or in the wiki
-3. Assign reviewers and yourself as assignee on the right sidebar
+2. Use the PR template under `.github` folder or in the [wiki](https://github.com/AztecGameLab/AztecGameLaboratory/wiki/Pull-Request-Template)
+```
+> ⚠️ NOTE: use notes like this to emphasize something about the PR. 
+> This could include other PRs this PR is built on top of; new or 
+> removed environment variables; reasons for why the PR is on hold; 
+> or anything else you would like to draw attention to.
 
->[My Example PR Here](https://github.com/AztecGameLab/AztecGameLaboratory/pull/2)
+## Problem
 
-Finally, the checks will run, someone will approve and you're officially a AGL Developer!
-Please ping me if you have any questions and check out my tutorial branch tut-kdo if you get stuck!
+_What problem are you trying to solve?_
+
+## Solution
+
+_How did you solve the problem?_
+
+## Other changes (e.g. bug fixes, UI tweaks, small refactors)
+
+## Deploy Notes
+
+_Notes regarding deployment of the contained body of work. These should note any
+new dependencies, new scripts, etc._
+
+**New environment variables**:
+
+-   `env var` : env var details
+
+**New scripts**:
+
+-   `script` : script details
+
+**New dependencies**:
+
+-   `dependency` : dependency details
+```
+3. Assign reviewers to the PR and yourself as assignee on the right sidebar
+
+>[My Example PR Reference](https://github.com/AztecGameLab/AztecGameLaboratory/pull/2)
+
+Finally, the checks will run, someone WILL approve and you're officially a AGL Developer!
+
+Please ping me if you have any questions and check out my tutorial branch `tut-kdo` if you get stuck!
 
 
 
