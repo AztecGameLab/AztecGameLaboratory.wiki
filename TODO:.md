@@ -5,3 +5,4 @@ Non-core related tasks for clean up later on:
 * form validation for new username and new avatar url
 * instructions on how to maintain firebase functions
 * API guide for firebase functions
+* establish error numbers for res.send in firebase functions
