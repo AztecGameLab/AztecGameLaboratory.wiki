@@ -7,3 +7,4 @@ Non-core related tasks for clean up later on:
 * API guide for firebase functions
 * establish error numbers for res.send in firebase functions
 * add favicon and update base HTML
+* error handling for image components (bad urls)
